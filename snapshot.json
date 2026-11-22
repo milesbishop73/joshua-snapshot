@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-15T06:45:44Z",
+  "generated_at_utc": "2026-11-22T06:44:30Z",
   "source": "JOSHUA_Command_Centre",
   "version": "1.0",
   "tabs": {
@@ -46,7 +46,7 @@
       },
       {
         "Capital_Gate_Status": "Days_Until_Review",
-        "DEPLOY": -223
+        "DEPLOY": -230
       },
       {
         "Capital_Gate_Status": "Overall_Score",
@@ -1150,6 +1150,39 @@
         "LLM_Failures": "",
         "Deputy_Challenge": "CHALLENGE",
         "Deputy_Severity": "LOW"
+      },
+      {
+        "Session_ID": "20261122_IC",
+        "Session_Date": "2026-11-22T08:00:00Z",
+        "Regime_Consensus": "Crypto: UNCERTAIN/CRASH/UNCERTAIN | IPO: BLOCKED | GDXJ: BROKEN",
+        "Crypto_Gate": "CLOSED",
+        "Crypto_Verdict": "BLOCKED",
+        "Crypto_Candidate": "",
+        "Crypto_Lead": "N/A",
+        "Crypto_Bear": "N/A",
+        "Crypto_Independent": "N/A",
+        "Crypto_SubChair": "N/A",
+        "IPO_Verdict": "BLOCKED",
+        "IPO_Candidate": "",
+        "GDXJ_Verdict": "BLOCKED",
+        "Reserved": "",
+        "Timestamp": "2026-11-22T14:44:00Z",
+        "Chair_Verdict": "DO NOT PROCEED",
+        "Chair_Executive_Summary": "All three trading silos — Crypto Mid-Cap Spot, IPO Lock-Up Shorts, and Junior Mining — are gate-blocked this session due to unfavourable or broken market regimes, so no capital will be deployed. The portfolio sits fully liquid at £68 with no open positions and no Kill Switch concerns; the system has completed only 1 trade and all self-termination thresholds are far from being triggered. No action is required today. For trading to resume, at least one silo must see its regime conditions recover — specifically BTC reclaiming its 200-day moving average for Crypto, the IPO regime unblocking, or the GDXJ gold/inflation/volatility gate legs returning valid readings.",
+        "Chair_Governance_Record": "Session 20261122_IC. Main Committee Chair final briefing (post Deputy Chair challenge). CAPITAL STATE: Total £68, Deployed £0, Available £68. Deployment cap (90%) = £61. Cooldown tier: NORMAL — full standard sizing permitted, no sizing penalty applies. Capital Gate: 100% — imposes no additional restriction beyond the gate-blocked silo verdicts. KILL SWITCH STATUS: 1 trade completed against 24-trade loss-count threshold and 36-trade win-rate threshold. All three Kill Switch legs (cumulative loss %, win rate %, max gain %) are at 0% of their respective trigger thresholds. No proximity concern; self-termination risk is negligible at this stage. Flagged for active monitoring once trade count reaches 5+. SILO GATE REVIEW: (1) Crypto Mid-Cap Spot — Regime: TRANSITION, allocation 0%. Algo gate CLOSED; BTC below 200DMA, 90-day return N/A. Verdict: GATE BLOCKED. Bull Override not checked — dual confirmation requirements (BULL regime + algo gate OPEN) cannot be met under TRANSITION regime. (2) IPO Lock-Up Shorts — Regime: BLOCKED. No candidates. Verdict: GATE BLOCKED. (3) Junior Mining GDXJ — Regime: BROKEN. GLD, TIP, and VIX gate legs all N/A. Verdict: GATE BLOCKED. SUB-COMMITTEE VERDICTS: All three silos returned GATE BLOCKED with conviction 0/5. Per verdict rules, when all sub-committees return DO NOT PROCEED or are gate-blocked, the Chair verdict is DO NOT PROCEED. CONTENTION ANALYSIS: Not applicable — no silos proceeded. A-040 contention rules not triggered. CAPITAL SUFFICIENCY: £68 available against £61 deployment cap. No exchange exposure concern; zero positions open. Portfolio heat = 0%. PORTFOLIO CONSTRAINTS: 0 of 3 simultaneous position slots used. 30% off-exchange reserve (Revolut) intact. A-040 PRIORITY HIERARCHY: Provisional; all silos at 0 filtered trades against 25-trade revalidation threshold. No revalidation trigger imminent.",
+        "Contention_Applied": false,
+        "Contention_Detail": "",
+        "Rules_Cited": "A-040",
+        "Bull_Override_Checked": false,
+        "Bull_Override_Result": "",
+        "Capital_Sufficient": true,
+        "Portfolio_Heat_Pct": 0,
+        "Monitoring_Items": "Crypto Mid-Cap: Monitor BTC vs 200DMA for regime transition to BULL or BEAR; algo gate remains CLOSED until confirmed.; IPO Lock-Up Shorts: Monitor for regime unblock; no candidates in pipeline this session.; Junior Mining GDXJ: Monitor GLD, TIP, and VIX gate legs for regime recovery from BROKEN status.; Kill Switch: 1 of 24/36 trades completed across loss-count and win-rate legs respectively. All Kill Switch legs (loss %, win rate %, max gain %) currently at 0% of thresholds. No near-term self-termination risk. Flag for reactivated monitoring once trade count reaches 5+.; Capital Gate: Currently at 100% — no additional sizing restriction beyond gate-blocked silos. Recheck if drawdown events occur.; Cooldown Tier: NORMAL — full standard sizing permitted when silos next open. No sizing penalty in effect.; A-040 Priority Hierarchy: Provisional. All silos at 0 filtered trades against 25-trade revalidation threshold. No revalidation trigger imminent.",
+        "Updated_At": "2026-11-22T14:44:00Z",
+        "Session_Health": "CLEAN",
+        "LLM_Failures": "",
+        "Deputy_Challenge": "CHALLENGE",
+        "Deputy_Severity": "LOW"
       }
     ],
     "Config": [
@@ -1451,86 +1484,6 @@
     ],
     "Action Log": [
       {
-        "Timestamp": "2026-10-16T13:25:33Z",
-        "Action_Type": "DAILY_SENTINEL",
-        "Source": "2026-10-16T07:00:00Z",
-        "Reference_ID": "0 alert(s), 0 action(s)",
-        "Description": "ALL CLEAR",
-        "Outcome": ""
-      },
-      {
-        "Timestamp": "2026-10-17T13:25:28Z",
-        "Action_Type": "DAILY_SENTINEL",
-        "Source": "2026-10-17T07:00:00Z",
-        "Reference_ID": "0 alert(s), 0 action(s)",
-        "Description": "ALL CLEAR",
-        "Outcome": ""
-      },
-      {
-        "Timestamp": "2026-10-18T05:43:08Z",
-        "Action_Type": "REGIME_ORCHESTRATOR",
-        "Source": "S0",
-        "Reference_ID": "CRYPTO",
-        "Description": "2W:CHOPPY_BULL, 1M:CHOPPY_BULL, 3M:BULL",
-        "Outcome": "3 timeframes assessed in 69s"
-      },
-      {
-        "Timestamp": "2026-10-18T05:43:59Z",
-        "Action_Type": "REGIME_SYNTHESIS",
-        "Source": "TREND_CONFIRMED",
-        "Reference_ID": "HIGH | ALIGNED | Avg conviction: 3/5",
-        "Description": "All three timeframes confirm bullish regime. Short, medium, and macro trends aligned.",
-        "Outcome": "Apps Script: runRegimeSynthesis()"
-      },
-      {
-        "Timestamp": "2026-10-18T05:44:07Z",
-        "Action_Type": "CRYPTO_DATA_ASSEMBLER",
-        "Source": "S0",
-        "Reference_ID": "CRYPTO",
-        "Description": "OPEN",
-        "Outcome": "15 candidates fetched"
-      },
-      {
-        "Timestamp": "2026-10-19T13:25:29Z",
-        "Action_Type": "DAILY_SENTINEL",
-        "Source": "2026-10-19T07:00:00Z",
-        "Reference_ID": "0 alert(s), 0 action(s)",
-        "Description": "ALL CLEAR",
-        "Outcome": ""
-      },
-      {
-        "Timestamp": "2026-10-20T13:25:29Z",
-        "Action_Type": "DAILY_SENTINEL",
-        "Source": "2026-10-20T07:00:00Z",
-        "Reference_ID": "0 alert(s), 0 action(s)",
-        "Description": "ALL CLEAR",
-        "Outcome": ""
-      },
-      {
-        "Timestamp": "2026-10-20T14:59:14Z",
-        "Action_Type": "CAPITAL_CHECK",
-        "Source": "Total: £38.05",
-        "Reference_ID": "Kraken: £0.00 | IG: £20.00 | Revolut: £18.05 (manual)",
-        "Description": "Deployable: £34.24 | Fixed Bet: £1000",
-        "Outcome": "Apps Script v1.0"
-      },
-      {
-        "Timestamp": "2026-10-21T13:25:29Z",
-        "Action_Type": "DAILY_SENTINEL",
-        "Source": "2026-10-21T07:00:00Z",
-        "Reference_ID": "0 alert(s), 0 action(s)",
-        "Description": "ALL CLEAR",
-        "Outcome": ""
-      },
-      {
-        "Timestamp": "2026-10-22T13:25:28Z",
-        "Action_Type": "DAILY_SENTINEL",
-        "Source": "2026-10-22T07:00:00Z",
-        "Reference_ID": "0 alert(s), 0 action(s)",
-        "Description": "ALL CLEAR",
-        "Outcome": ""
-      },
-      {
         "Timestamp": "2026-10-23T13:25:29Z",
         "Action_Type": "DAILY_SENTINEL",
         "Source": "2026-10-23T07:00:00Z",
@@ -1804,6 +1757,86 @@
       },
       {
         "Timestamp": "2026-11-15T06:44:24Z",
+        "Action_Type": "CRYPTO_DATA_ASSEMBLER",
+        "Source": "S0",
+        "Reference_ID": "CRYPTO",
+        "Description": "CLOSED",
+        "Outcome": "15 candidates fetched"
+      },
+      {
+        "Timestamp": "2026-11-16T15:25:30Z",
+        "Action_Type": "DAILY_SENTINEL",
+        "Source": "2026-11-16T08:00:00Z",
+        "Reference_ID": "0 alert(s), 0 action(s)",
+        "Description": "ALL CLEAR",
+        "Outcome": ""
+      },
+      {
+        "Timestamp": "2026-11-17T15:25:34Z",
+        "Action_Type": "DAILY_SENTINEL",
+        "Source": "2026-11-17T08:00:00Z",
+        "Reference_ID": "0 alert(s), 0 action(s)",
+        "Description": "ALL CLEAR",
+        "Outcome": ""
+      },
+      {
+        "Timestamp": "2026-11-17T15:59:23Z",
+        "Action_Type": "CAPITAL_CHECK",
+        "Source": "Total: £67.96",
+        "Reference_ID": "Kraken: £29.91 | IG: £20.00 | Revolut: £18.05 (manual)",
+        "Description": "Deployable: £61.16 | Fixed Bet: £1000",
+        "Outcome": "Apps Script v1.0"
+      },
+      {
+        "Timestamp": "2026-11-18T15:25:35Z",
+        "Action_Type": "DAILY_SENTINEL",
+        "Source": "2026-11-18T08:00:00Z",
+        "Reference_ID": "0 alert(s), 0 action(s)",
+        "Description": "ALL CLEAR",
+        "Outcome": ""
+      },
+      {
+        "Timestamp": "2026-11-19T15:25:32Z",
+        "Action_Type": "DAILY_SENTINEL",
+        "Source": "2026-11-19T08:00:00Z",
+        "Reference_ID": "0 alert(s), 0 action(s)",
+        "Description": "ALL CLEAR",
+        "Outcome": ""
+      },
+      {
+        "Timestamp": "2026-11-20T15:25:36Z",
+        "Action_Type": "DAILY_SENTINEL",
+        "Source": "2026-11-20T08:00:00Z",
+        "Reference_ID": "0 alert(s), 0 action(s)",
+        "Description": "ALL CLEAR",
+        "Outcome": ""
+      },
+      {
+        "Timestamp": "2026-11-21T15:25:30Z",
+        "Action_Type": "DAILY_SENTINEL",
+        "Source": "2026-11-21T08:00:00Z",
+        "Reference_ID": "0 alert(s), 0 action(s)",
+        "Description": "ALL CLEAR",
+        "Outcome": ""
+      },
+      {
+        "Timestamp": "2026-11-22T06:42:30Z",
+        "Action_Type": "REGIME_ORCHESTRATOR",
+        "Source": "S0",
+        "Reference_ID": "CRYPTO",
+        "Description": "2W:UNCERTAIN, 1M:CRASH, 3M:UNCERTAIN",
+        "Outcome": "3 timeframes assessed in 31s"
+      },
+      {
+        "Timestamp": "2026-11-22T06:43:02Z",
+        "Action_Type": "REGIME_SYNTHESIS",
+        "Source": "TRANSITION",
+        "Reference_ID": "LOW | MIXED | Avg conviction: 1.3/5",
+        "Description": "Timeframes show mixed signals that do not match a known structural pattern. Market may be transitioning between regimes.",
+        "Outcome": "Apps Script: runRegimeSynthesis()"
+      },
+      {
+        "Timestamp": "2026-11-22T06:43:14Z",
         "Action_Type": "CRYPTO_DATA_ASSEMBLER",
         "Source": "S0",
         "Reference_ID": "CRYPTO",
