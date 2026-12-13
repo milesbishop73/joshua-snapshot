@@ -16,7 +16,7 @@ th { background: #f5f5f5; }
 <body>
 <h1>JOSHUA Run Snapshot</h1>
 <div class="meta">
-<p>Generated: 2026-12-06T06:44:29Z</p>
+<p>Generated: 2026-12-13T06:44:26Z</p>
 <p>Source: JOSHUA_Command_Centre</p>
 <p>Tabs: Trade Book, IC_Briefings, Tab 9A - Regime History, IC Sessions, Config, Capital Ledger, Cooldown Tracker, Kill Switches, Action Log</p>
 </div>
@@ -33,12 +33,12 @@ th { background: #f5f5f5; }
 <tr><td>Capital_Allocated_%</td><td>0.63</td></tr>
 <tr><td>Gate_Confidence</td><td>0.75</td></tr>
 <tr><td>Gate_Valid_Until</td><td>2026-05-03T23:00:00Z</td></tr>
-<tr><td>Days_Until_Review</td><td>-244</td></tr>
+<tr><td>Days_Until_Review</td><td>-251</td></tr>
 <tr><td>Overall_Score</td><td>7</td></tr>
 <tr><td>Date</td><td>2W_Regime</td></tr>
 <tr><td>2026-02-23T08:00:00Z</td><td>Choppy Bull</td></tr>
 </table>
-<h2>IC Sessions (36 rows)</h2>
+<h2>IC Sessions (37 rows)</h2>
 <table>
 <tr><th>Session_ID</th><th>Session_Date</th><th>Regime_Consensus</th><th>Crypto_Gate</th><th>Crypto_Verdict</th><th>Crypto_Candidate</th><th>Crypto_Lead</th><th>Crypto_Bear</th><th>Crypto_Independent</th><th>Crypto_SubChair</th><th>IPO_Verdict</th><th>IPO_Candidate</th><th>GDXJ_Verdict</th><th>Reserved</th><th>Timestamp</th><th>Chair_Verdict</th><th>Chair_Executive_Summary</th><th>Chair_Governance_Record</th><th>Contention_Applied</th><th>Contention_Detail</th><th>Rules_Cited</th><th>Bull_Override_Checked</th><th>Bull_Override_Result</th><th>Capital_Sufficient</th><th>Portfolio_Heat_Pct</th><th>Monitoring_Items</th><th>Updated_At</th><th>Session_Health</th><th>LLM_Failures</th><th>Deputy_Challenge</th><th>Deputy_Severity</th></tr>
 <tr><td>20260406_IC</td><td>2026-04-06T07:00:00Z</td><td>Crypto: BEAR/UNCERTAIN/UNCERTAIN | IPO: CAUTIOUS | GDXJ: BROKEN</td><td>CLOSED</td><td>BLOCKED</td><td></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>DO NOT PROCEED</td><td>APXT (lock-up: 2026-04-25)</td><td>BLOCKED</td><td></td><td>2026-04-07T05:02:00Z</td><td>DO NOT PROCEED</td><td>No trades are being deployed today. All three silos are blocked: the crypto silo is in a transitional market regime with its algorithmic gate closed, the junior mining silo is in a broken regime with no valid gate readings, and the IPO shorts sub-committee issued a formal Do Not Proceed on candidate APXT despite high analyst conviction — the committee chair cannot override that verdict. For reconsideration, the IPO silo needs to achieve the required analyst consensus threshold, the crypto silo needs Bitcoin to establish a clear trend above or below its 200-day moving average, and the mining silo needs its gold, inflation, and volatility gate legs to return valid readings. Full capital of £48 remains available and undeployed.</td><td>Session 20260406_IC — Main Committee Chair Review.
@@ -786,6 +786,31 @@ VERDICT: DO NOT PROCEED. All three sub-committees returned GATE BLOCKED verdicts
 (5) PORTFOLIO HEAT: 0%. No open positions across any silo.
 
 (6) STANDING MONITORING ITEMS: Two governance gaps elevated this session. First: filtered trade counts per silo have not been reported, preventing revalidation tracking of the A-040 provisional priority hierarchy. This is a formal process action item, not merely a monitoring note. Second: with 1 completed trade, the Kill Switch 30% win rate floor will become a live constraint upon the first losing trade. A running win/loss ledger must be established before that event occurs. Kill Switch trade-count thresholds (24/36) are not proximate.</td><td>false</td><td></td><td>A-040</td><td>true</td><td>Not applicable. Crypto regime is FULL_BEAR and algo gate is CLOSED. Dual confirmation required for Bull Override (BULL regime + OPEN gate) is unmet on both legs. Override cannot be invoked.</td><td>true</td><td>0</td><td>FILTERED TRADE COUNT TRACKING — PROCESS GAP (ELEVATED): No silo has reported filtered trade counts this session. This is a formal governance gap. The provisional A-040 priority hierarchy (IPO Shorts → GDXJ → Crypto) requires revalidation at 25 filtered trades per silo. Until counts are reported and tracked, revalidation cannot be triggered. Action required: sub-committees must report cumulative filtered trade counts in every session report, regardless of gate status.; KILL SWITCH PROXIMITY — WIN RATE FLOOR: With 1 completed trade on record, the 30% win rate Kill Switch floor is not yet a live numeric constraint, but it will become one immediately upon the first losing trade (1 loss from 1 trade = 0% win rate, triggering the floor). No formal tracking process exists yet. Action required before next losing trade: establish a running win/loss ledger visible to the Chair at each session.; KILL SWITCH TRADE COUNT THRESHOLDS: Thresholds at 24 and 36 completed trades are distant (1 trade completed). No proximity risk. Monitor passively.; CRYPTO REGIME: FULL_BEAR. BTC below 200DMA. No re-entry until regime shifts to at least NEUTRAL and algo gate opens.; IPO SILO: No eligible candidates in IPO_Candidates tab. Monitor for new lock-up expiry candidates.; GDXJ SILO: Regime BROKEN. All three gate legs (GLD, TIP, VIX) returned N/A. Sub-committee should clarify whether N/A reflects data unavailability or confirmed gate failure, to distinguish BROKEN from UNKNOWN regime status. This is a secondary governance gap.; CAPITAL GATE: NORMAL cooldown tier confirmed. Fixed Bet at 100%. Deployable cap £61 (90% of £68). 30% permanent off-exchange reserve (Revolut) = £20.40 notional floor. All constraints satisfied at zero deployment.</td><td>2026-12-06T14:44:00Z</td><td>CLEAN</td><td></td><td>CHALLENGE</td><td>LOW</td></tr>
+<tr><td>20261213_IC</td><td>2026-12-13T08:00:00Z</td><td>Crypto: CRASH/CRASH/UNCERTAIN | IPO: UNCERTAIN | GDXJ: BROKEN</td><td>CLOSED</td><td>BLOCKED</td><td></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>BLOCKED</td><td></td><td>BLOCKED</td><td></td><td>2026-12-13T14:44:00Z</td><td>DO NOT PROCEED</td><td>All three silos are gate-blocked this session: Crypto is in a transition regime with the algorithmic gate closed, there are no eligible IPO lock-up short candidates, and Junior Mining is in a broken regime. The unanimous verdict is DO NOT PROCEED — no capital is deployed. For reconsideration, the system needs at least one of the following: Bitcoin to recover above its 200-day moving average and the algo gate to reopen for Crypto, a new IPO lock-up expiry candidate to appear in the pipeline for IPO Shorts, or the GDXJ regime to restore with all three gate legs returning valid readings for Junior Mining. Kill Switch standing is healthy at 0% drawdown against a 40% threshold, and full capital of £68 remains available for the next eligible session.</td><td>SESSION 20261213_IC — MAIN COMMITTEE CHAIR FINAL BRIEFING (POST DEPUTY CHALLENGE)
+
+(1) SILO GATE STATUS AND REGIME:
+All three silos are gate-blocked. Crypto Mid-Cap Spot: regime TRANSITION, algo gate CLOSED, BTC below 200DMA — no deployment eligible. IPO Lock-Up Shorts: gate-blocked, no eligible candidates in IPO_Candidates tab. Junior Mining GDXJ: gate-blocked, regime BROKEN, all three gate legs (GLD, TIP, VIX) returning N/A.
+
+(2) SUB-COMMITTEE VERDICTS:
+All three sub-committees returned GATE BLOCKED / DO NOT PROCEED with conviction 0/5 and no candidates. Per verdict rules, unanimous DO NOT PROCEED is the only permissible Chair verdict.
+
+(3) CONTENTION ANALYSIS:
+No contention applicable. No silo reached PROCEED. A-040-R1 through R3 are noted but not triggered. No TradFi capital competition arises.
+
+(4) BULL OVERRIDE CHECK (A-040-R4):
+Check PERFORMED. Result: NULL. Crypto regime is TRANSITION, not BULL. Algo gate is CLOSED. Both legs of the dual confirmation requirement fail. Override does not apply and is not invoked.
+
+(5) CAPITAL GATE AND COOLDOWN:
+Cooldown tier: NORMAL. Capital Gate: 100% of Fixed Bet. No penalty. Available deployment: £61 (90% of £68). Deployed: £0. Portfolio heat: 0%.
+
+(6) KILL SWITCH STANDING (mandatory disclosure):
+Drawdown: 0% vs 40% threshold — SAFE. Win rate: 0% — not yet applicable (fewer than minimum trades for statistical gate). Trades completed: 1. Kill Switch is not proximate. Disclosure logged per governance standard.
+
+(7) PRIORITY HIERARCHY STATUS (A-040-R5):
+Hierarchy remains PROVISIONAL. 1 filtered trade completed. Revalidation threshold is 25 per silo. System is operating entirely outside the statistical validation window. Any future PROCEED session executes under an unvalidated governance structure. This is a standing process risk, flagged in monitoring items.
+
+(8) EXCHANGE EXPOSURE:
+0% on all exchanges. 30% Revolut reserve constraint satisfied. No cap concerns.</td><td>false</td><td></td><td>A-040-R1, A-040-R2, A-040-R3, A-040-R4, A-040-R5</td><td>true</td><td>NULL — preconditions evaluated and not met. Crypto regime is TRANSITION (not BULL) and algo gate is CLOSED. Dual confirmation requirement under A-040-R4 fails on both legs. Override does not apply. Check logged as PERFORMED with result NULL.</td><td>true</td><td>0</td><td>KILL SWITCH STANDING (session 20261213_IC): Drawdown 0% vs 40% threshold — SAFE. Win rate 0% vs 30% minimum threshold — NOT YET APPLICABLE (fewer than 10 trades completed; win rate gate activates at statistical minimum). Trades completed: 1 of 24 (equity) / 1 of 36 (crypto) thresholds. Kill Switch is not proximate but standing must be disclosed each session per governance standard.; CAPITAL GATE: Cooldown tier NORMAL confirmed. Capital Gate at 100% of Fixed Bet. No penalty applied. Available deployment: £61 (90% cap of £68 total).; PRIORITY HIERARCHY REVALIDATION FLAG (A-040-R5): Priority hierarchy remains PROVISIONAL. Only 1 filtered trade completed across all silos. Revalidation trigger is 25 filtered trades per silo. System is operating entirely outside the statistical validation window. Any future PROCEED session will execute under an unvalidated governance structure. This process risk compounds with each session. Flag standing until per-silo thresholds are approached.; CRYPTO REGIME: TRANSITION. BTC below 200DMA. Algo gate CLOSED. Monitor for regime shift to BULL and gate reopening before Crypto Mid-Cap Spot can be reconsidered.; IPO LOCK-UP SHORTS: No eligible candidates in IPO_Candidates tab. Monitor for new IPO lock-up expiry candidates entering the pipeline.; JUNIOR MINING GDXJ: Regime BROKEN. All three gate legs (GLD, TIP, VIX) returning N/A. Monitor for regime restoration before GDXJ can be reconsidered.; EXCHANGE EXPOSURE: 0% on all exchanges. 30% permanent off-exchange reserve (Revolut) constraint is satisfied. No exchange cap concerns.</td><td>2026-12-13T14:44:00Z</td><td>CLEAN</td><td></td><td>CHALLENGE</td><td>LOW</td></tr>
 </table>
 <h2>Config (45 rows)</h2>
 <table>
@@ -853,16 +878,6 @@ VERDICT: DO NOT PROCEED. All three sub-committees returned GATE BLOCKED verdicts
 <h2>Action Log (45 rows)</h2>
 <table>
 <tr><th>Timestamp</th><th>Action_Type</th><th>Source</th><th>Reference_ID</th><th>Description</th><th>Outcome</th></tr>
-<tr><td>2026-11-06T15:25:30Z</td><td>DAILY_SENTINEL</td><td>2026-11-06T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
-<tr><td>2026-11-07T15:25:29Z</td><td>DAILY_SENTINEL</td><td>2026-11-07T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
-<tr><td>2026-11-08T06:42:23Z</td><td>REGIME_ORCHESTRATOR</td><td>S0</td><td>CRYPTO</td><td>2W:SIDEWAYS, 1M:SIDEWAYS, 3M:CHOPPY_BULL</td><td>3 timeframes assessed in 25s</td></tr>
-<tr><td>2026-11-08T06:42:51Z</td><td>REGIME_SYNTHESIS</td><td>TREND_EXHAUSTION</td><td>MEDIUM | DIVERGING | Avg conviction: 3/5</td><td>Macro trend still bullish but shorter timeframes have deteriorated. Possible trend exhaustion or regime transition.</td><td>Apps Script: runRegimeSynthesis()</td></tr>
-<tr><td>2026-11-08T06:42:54Z</td><td>CRYPTO_DATA_ASSEMBLER</td><td>S0</td><td>CRYPTO</td><td>OPEN</td><td>0 candidates fetched</td></tr>
-<tr><td>2026-11-09T15:25:29Z</td><td>DAILY_SENTINEL</td><td>2026-11-09T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
-<tr><td>2026-11-10T15:25:33Z</td><td>DAILY_SENTINEL</td><td>2026-11-10T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
-<tr><td>2026-11-10T15:59:15Z</td><td>CAPITAL_CHECK</td><td>Total: £67.96</td><td>Kraken: £29.91 | IG: £20.00 | Revolut: £18.05 (manual)</td><td>Deployable: £61.16 | Fixed Bet: £1000</td><td>Apps Script v1.0</td></tr>
-<tr><td>2026-11-11T15:25:29Z</td><td>DAILY_SENTINEL</td><td>2026-11-11T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
-<tr><td>2026-11-12T15:25:30Z</td><td>DAILY_SENTINEL</td><td>2026-11-12T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
 <tr><td>2026-11-13T15:25:29Z</td><td>DAILY_SENTINEL</td><td>2026-11-13T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
 <tr><td>2026-11-14T15:25:33Z</td><td>DAILY_SENTINEL</td><td>2026-11-14T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
 <tr><td>2026-11-15T06:43:18Z</td><td>REGIME_ORCHESTRATOR</td><td>S0</td><td>CRYPTO</td><td>2W:UNCERTAIN, 1M:UNCERTAIN, 3M:SIDEWAYS</td><td>3 timeframes assessed in 79s</td></tr>
@@ -898,6 +913,16 @@ VERDICT: DO NOT PROCEED. All three sub-committees returned GATE BLOCKED verdicts
 <tr><td>2026-12-06T06:42:24Z</td><td>REGIME_ORCHESTRATOR</td><td>S0</td><td>CRYPTO</td><td>2W:CRASH, 1M:CRASH, 3M:CRASH</td><td>3 timeframes assessed in 26s</td></tr>
 <tr><td>2026-12-06T06:42:49Z</td><td>REGIME_SYNTHESIS</td><td>FULL_BEAR</td><td>HIGH | ALIGNED | Avg conviction: 4/5</td><td>All three timeframes confirm bearish regime. Market structure is uniformly negative.</td><td>Apps Script: runRegimeSynthesis()</td></tr>
 <tr><td>2026-12-06T06:42:56Z</td><td>CRYPTO_DATA_ASSEMBLER</td><td>S0</td><td>CRYPTO</td><td>CLOSED</td><td>15 candidates fetched</td></tr>
+<tr><td>2026-12-07T15:25:30Z</td><td>DAILY_SENTINEL</td><td>2026-12-07T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
+<tr><td>2026-12-08T15:25:31Z</td><td>DAILY_SENTINEL</td><td>2026-12-08T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
+<tr><td>2026-12-08T15:59:19Z</td><td>CAPITAL_CHECK</td><td>Total: £67.96</td><td>Kraken: £29.91 | IG: £20.00 | Revolut: £18.05 (manual)</td><td>Deployable: £61.16 | Fixed Bet: £1000</td><td>Apps Script v1.0</td></tr>
+<tr><td>2026-12-09T15:25:30Z</td><td>DAILY_SENTINEL</td><td>2026-12-09T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
+<tr><td>2026-12-10T15:25:30Z</td><td>DAILY_SENTINEL</td><td>2026-12-10T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
+<tr><td>2026-12-11T15:25:32Z</td><td>DAILY_SENTINEL</td><td>2026-12-11T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
+<tr><td>2026-12-12T15:25:37Z</td><td>DAILY_SENTINEL</td><td>2026-12-12T08:00:00Z</td><td>0 alert(s), 0 action(s)</td><td>ALL CLEAR</td><td></td></tr>
+<tr><td>2026-12-13T06:42:25Z</td><td>REGIME_ORCHESTRATOR</td><td>S0</td><td>CRYPTO</td><td>2W:CRASH, 1M:CRASH, 3M:UNCERTAIN</td><td>3 timeframes assessed in 27s</td></tr>
+<tr><td>2026-12-13T06:42:51Z</td><td>REGIME_SYNTHESIS</td><td>TRANSITION</td><td>LOW | MIXED | Avg conviction: 2.7/5</td><td>Timeframes show mixed signals that do not match a known structural pattern. Market may be transitioning between regimes.</td><td>Apps Script: runRegimeSynthesis()</td></tr>
+<tr><td>2026-12-13T06:42:58Z</td><td>CRYPTO_DATA_ASSEMBLER</td><td>S0</td><td>CRYPTO</td><td>CLOSED</td><td>15 candidates fetched</td></tr>
 </table>
 </body>
 </html>
